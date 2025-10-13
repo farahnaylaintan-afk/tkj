@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Intan Farah Nayla</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .cv-container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    header {
+      background: #2b6cb0;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      letter-spacing: 1px;
+    }
+
+    header h2 {
+      font-weight: 400;
+      margin-top: 5px;
+      font-size: 1.2em;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .left {
+      background: #edf2f7;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .left h3 {
+      border-bottom: 2px solid #2b6cb0;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+      color: #2b6cb0;
+    }
+
+    .left p, .right p {
+      margin: 6px 0;
+      font-size: 0.95em;
+    }
+
+    .right h3 {
+      color: #2b6cb0;
+      border-bottom: 2px solid #2b6cb0;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #2b6cb0;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 15px;
+      font-size: 0.85em;
+      margin: 4px 3px;
+    }
+
+    footer {
+      background: #2b6cb0;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 700px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <header>
+      <h1>Intan Farah Nayla</h1>
+      <h2>Siswa SMK Komputama Majenang - Jurusan TJKT</h2>
+    </header>
+
+    <div class="content">
+      <!-- Bagian Kiri -->
+      <div class="left">
+        <h3>📞 Kontak</h3>
+        <p>Email: intanfnayla@gmail.com</p>
+        <p>No. HP: 08xx-xxxx-xxxx</p>
+        <p>Alamat: Majenang, Cilacap, Jawa Tengah</p>
+
+        <h3>🎓 Pendidikan</h3>
+        <p><b>SMK Komputama Majenang</b> (2023 - Sekarang)<br>
+        Jurusan: Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</p>
+
+        <h3>💻 Keterampilan</h3>
+        <div class="skills">
+          <span>Instalasi Jaringan</span>
+          <span>Konfigurasi Mikrotik</span>
+          <span>Desain Web</span>
+          <span>Microsoft Office</span>
+          <span>Troubleshooting</span>
+        </div>
+      </div>
+
+      <!-- Bagian Kanan -->
+      <div class="right">
+        <h3>👩‍💻 Tentang Saya</h3>
+        <p>Saya adalah seorang siswi SMK Komputama Majenang jurusan TJKT yang bersemangat belajar tentang teknologi jaringan dan komputer. Saya memiliki minat dalam dunia IT, terutama di bidang jaringan, desain web, dan pemeliharaan sistem.</p>
+
+        <h3>🎯 Pengalaman / Proyek</h3>
+        <p><b>Proyek Sekolah:</b> Membuat dan mengkonfigurasi jaringan LAN sederhana untuk laboratorium komputer.</p>
+        <p><b>Desain Web Pribadi:</b> Membuat portofolio online menggunakan HTML dan CSS dasar.</p>
+
+        <h3>🏆 Prestasi</h3>
+        <p>• Juara 2 Lomba Desain Web Tingkat Sekolah</p>
+        <p>• Anggota Aktif Ekstrakurikuler IT Club SMK Komputama</p>
+      </div>
+    </div>
+
+    <footer>
+      © 2025 Intan Farah Nayla | SMK Komputama Majenang
+    </footer>
+  </div>
+</body>
+</html>
